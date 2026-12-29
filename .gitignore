@@ -1,0 +1,82 @@
+# Python environments, builds and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Node.js, generated builds and test output
+node_modules/
+.npm/
+.cache/
+build/
+dist/
+coverage/
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+*.local.env
+secrets/
+credentials*.json
+secrets*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Share sanitized configuration samples
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+!credentials*.example.json
+!secrets*.example.json
+!*.example.env
+
+# Local research inputs and sensitive files
+data/
+dataset/
+datasets/
+patient_data/
+patient-data/
+fundus_images/
+uploads/
+*.dcm
+*.dicom
+
+# Generated reports and inference output
+/reports/
+generated_reports/
+generated-reports/
+outputs/
+predictions/
+
+# Model weights, exports and checkpoints
+checkpoints/
+weights/
+saved_model/
+*.ckpt
+*.ckpt.*
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.keras
+*.tflite
+*.safetensors
+*.pb
+*.data-?????-of-?????
+*.joblib
+*.pkl
